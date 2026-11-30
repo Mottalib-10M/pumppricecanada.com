@@ -21,8 +21,8 @@ const t = (hd: string[], r: Array<Array<string | number>>, cap: string, a: Array
 const tor = K.fuelOf('toronto', 'regular')!;
 ---
 <PageLayout title={title} description={description} lang={lang} jsonLd={[webPageSchema({ name: 'Méthode', description, path, lang }), breadcrumbSchema([{ name: 'Accueil', path: route('home', lang) }, { name: 'Méthode', path }])]} breadcrumbs={[{ label: 'Méthode' }]}>
+  <header class="mb-6"><h1 class="text-3xl font-bold md:text-4xl">Comment les chiffres sont construits</h1></header>
   <article class="prose prose-slate max-w-none">
-    <h1>Comment les chiffres sont construits</h1>
     <p>Chaque prix de ce site part d’une publication officielle, lue par un script qui tourne chaque jour (le {F.day(S.today)} pour cette édition). Rien n’est signalé par des usagers, rien n’est copié d’un autre site de prix, et rien de ce que vous tapez dans un simulateur ne quitte votre navigateur. Cette page décrit les sources, l’estimation du lendemain, la mesure de son écart, la reconstitution des taxes et ce qui est laissé de côté.</p>
     <h2>Les sources officielles</h2>
     <ul>

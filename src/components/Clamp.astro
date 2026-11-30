@@ -9,7 +9,8 @@ import type { Locale } from '../i18n/routes';
 interface Props { text: string; lang: Locale; id: string; sentences?: number; class?: string }
 const { text, lang, id, sentences = 1, class: cls = '' } = Astro.props;
 // Coupe entre deux phrases : ponctuation finale, espace, puis majuscule. « 7,5 % » ne coupe pas.
-const parts = text.split(/(?<=[.!?])\s+(?=\p{Lu})/u);
+// « St. John's », « Ste. Marie » : une abréviation ne finit pas la phrase (check-premier-ecran, 2026-11-30).
+const parts = text.split(/(?<=[.!?])(?<!\b(?:St|Ste|Mt|Dr|Mr|Mrs)\.)\s+(?=\p{Lu})/u);
 const head = parts.slice(0, sentences).join(' ').trim();
 const rest = parts.slice(sentences).join(' ').trim();
 ---

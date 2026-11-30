@@ -39,7 +39,7 @@ export default function SpecTool({ kind, lang, arg, methodHref, idPrefix = 't' }
   const set = (id: string) => (x: number | string) => setV((o) => ({ ...o, [id]: x }));
   const field = (i: Input) => {
     const id = `${idPrefix}-${i.id}`;
-    const cls = i.wide ? 'sm:col-span-2' : '';
+    const cls = i.wide ? 'sm:col-span-2 lg:col-span-1' : '';
     if (i.kind === 'choice') return <div key={i.id} className={`grid grid-rows-subgrid row-span-3 ${cls}`}><Choice id={id} label={i.label} value={String(rv[i.id])} options={i.options} onChange={set(i.id)} /></div>;
     if (i.kind === 'select') return <SelectField key={i.id} id={id} label={i.label} value={String(rv[i.id])} onChange={set(i.id)} options={optsOf(i, rv)} help={i.help} className={cls} />;
     return <NumberField key={i.id} id={id} label={i.label} value={Number(rv[i.id])} onChange={set(i.id)} unit={i.unit} max={i.max} decimals={i.decimals} help={i.help} className={cls} lang={lang} />;
@@ -47,13 +47,14 @@ export default function SpecTool({ kind, lang, arg, methodHref, idPrefix = 't' }
   const main = spec.inputs.filter((i) => !i.adv), adv = spec.inputs.filter((i) => i.adv);
   return (
     <div className="rounded-xl border border-navy-200 bg-white p-4 sm:p-5">
-      <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,23rem)]">
-        <form className="grid content-start grid-cols-1 gap-x-4 gap-y-3 sm:grid-cols-2" onSubmit={(e) => e.preventDefault()}>
+      {/* Bureau : deux colonnes égales et champs empilés, sinon grand vide sous les champs à côté d'un résultat étroit et haut (check-rendu, 2026-11-30). */}
+      <div className="grid gap-5 lg:grid-cols-2">
+        <form className="grid content-start grid-cols-1 gap-x-4 gap-y-3 sm:grid-cols-2 lg:grid-cols-1" onSubmit={(e) => e.preventDefault()}>
           {main.map(field)}
           {adv.length > 0 && (
-            <details className="sm:col-span-2 rounded-lg border border-navy-200 px-3 py-2">
+            <details className="sm:col-span-2 lg:col-span-1 rounded-lg border border-navy-200 px-3 py-2">
               <summary className="cursor-pointer text-sm font-medium text-navy-700">{ui.moreOptions}</summary>
-              <div className="mt-3 grid grid-cols-1 gap-x-4 gap-y-3 sm:grid-cols-2">{adv.map(field)}</div>
+              <div className="mt-3 grid grid-cols-1 gap-x-4 gap-y-3 sm:grid-cols-2 lg:grid-cols-1">{adv.map(field)}</div>
             </details>
           )}
         </form>

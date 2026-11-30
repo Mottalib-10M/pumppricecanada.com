@@ -10,8 +10,8 @@ const description = GA4_ID ? 'Des témoins de mesure d’audience Google Analyti
      retoucher à la main : relancer le script. Un passage propre au site se garde entre
      les marqueurs site:debut et site:fin. */}
 <PageLayout title={title} description={description} lang={lang} noindex={true} breadcrumbs={[{ label: 'Témoins' }]} showAuthor={false}>
+  <header class="mb-6"><h1 class="text-3xl font-bold md:text-4xl">Témoins (cookies)</h1></header>
   <div class="prose prose-slate max-w-none">
-    <h1>Témoins (cookies)</h1>
     {GA4_ID ? (<>
     <p>Le site dépose des témoins de mesure d’audience Google Analytics, et ceux-là seulement : ni témoin publicitaire, ni témoin de réseau social. Le détail des traitements figure dans la <a href={route('privacy', lang)}>politique de confidentialité</a>.</p>
     <h2>Les témoins déposés</h2>

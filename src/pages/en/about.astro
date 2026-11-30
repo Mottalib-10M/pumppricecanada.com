@@ -13,8 +13,8 @@ const description = 'Pump Price Canada is published by Radif Partners: official 
 const s = (k: string, t: string) => srcLink(k, lang, t);
 ---
 <PageLayout title={title} description={description} lang={lang} jsonLd={[profilePageSchema({ path, lang }), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: 'About', path }])]} breadcrumbs={[{ label: 'About' }]}>
+  <header class="mb-6"><h1 class="text-3xl font-bold md:text-4xl">About Pump Price Canada</h1></header>
   <article class="prose prose-slate max-w-none">
-    <h1>About Pump Price Canada</h1>
     <p>{AUTHOR_DESC.en}</p>
     <h2>Why this site exists</h2>
     <p>Someone who searches for tomorrow's gas price mostly finds three kinds of pages. News sites repeat one sentence from a forecaster ("prices are expected to fall 2 cents") with no method and no track record. Price apps show what users reported, without saying how old each report is, and often ask you to install something or sign up. Official sources publish solid averages, but as tables or PDFs, weekly or monthly, with no fill-up cost and no idea of what tomorrow looks like.</p>

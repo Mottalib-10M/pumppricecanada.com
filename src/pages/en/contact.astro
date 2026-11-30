@@ -9,8 +9,8 @@ const path = route('contact', lang);
 const description = 'Write to the publisher of Pump Price Canada about a 2026 price, a tax rate or a source. Email only, no form, no account, and no station or product to sell to you.';
 ---
 <PageLayout title="Contact Pump Price Canada 2026: corrections and sources" description={description} lang={lang} noindex={true} jsonLd={[contactPageSchema({ name: 'Contact', description, path, lang })]} breadcrumbs={[{ label: 'Contact' }]} showAuthor={false}>
+  <header class="mb-6"><h1 class="text-3xl font-bold md:text-4xl">Contact</h1></header>
   <div class="prose prose-slate max-w-none">
-    <h1>Contact</h1>
     <p>Write to <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. There is no form, no phone line and no account: one address, read by the people who keep the calculators up to date.</p>
     <h2>Messages that help</h2>
     <ul>

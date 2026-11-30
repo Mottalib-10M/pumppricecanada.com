@@ -20,8 +20,8 @@ const t = (hd: string[], r: Array<Array<string | number>>, cap: string, a: Array
 const tor = K.fuelOf('toronto', 'regular')!;
 ---
 <PageLayout title={title} description={description} lang={lang} jsonLd={[webPageSchema({ name: 'Method', description, path, lang }), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: 'Method', path }])]} breadcrumbs={[{ label: 'Method' }]}>
+  <header class="mb-6"><h1 class="text-3xl font-bold md:text-4xl">How the figures are built</h1></header>
   <article class="prose prose-slate max-w-none">
-    <h1>How the figures are built</h1>
     <p>Every price on this site starts from an official publication, read by a script that runs every day ({E.day(S.today)} for this edition). Nothing is reported by users, nothing is copied from another price site, and nothing you type in a calculator leaves your browser. This page sets out the sources, the estimate for tomorrow, how its error is measured, how taxes are rebuilt and what is left out.</p>
     <h2>The official sources</h2>
     <ul>

@@ -13,8 +13,8 @@ const description = 'Prix à la pompe Canada, édité par Radif Partners : prix 
 const s = (k: string, t: string) => srcLink(k, lang, t);
 ---
 <PageLayout title={title} description={description} lang={lang} jsonLd={[profilePageSchema({ path, lang }), breadcrumbSchema([{ name: 'Accueil', path: route('home', lang) }, { name: 'À propos', path }])]} breadcrumbs={[{ label: 'À propos' }]}>
+  <header class="mb-6"><h1 class="text-3xl font-bold md:text-4xl">À propos de Prix à la pompe Canada</h1></header>
   <article class="prose prose-slate max-w-none">
-    <h1>À propos de Prix à la pompe Canada</h1>
     <p>{AUTHOR_DESC.fr}</p>
     <h2>Pourquoi ce site existe</h2>
     <p>Qui cherche le prix de l’essence de demain trouve surtout trois sortes de pages. Les sites d’information reprennent une phrase d’un prévisionniste (« une baisse de 2 cents est prévue ») sans méthode ni historique. Les applications de prix montrent ce que les usagers ont signalé, sans dire de quand date chaque signalement, et demandent souvent d’installer quelque chose ou de s’inscrire. Les sources officielles publient des moyennes solides, mais en tableaux ou en PDF, à la semaine ou au mois, sans coût du plein ni idée du lendemain.</p>
