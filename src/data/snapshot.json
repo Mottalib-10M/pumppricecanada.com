@@ -1,23 +1,23 @@
 {
  "_lisezmoi": "Généré par scripts/build-snapshot.ts à chaque build : ne pas modifier à la main.",
- "today": "2026-12-05",
- "tomorrow": "2026-12-06",
+ "today": "2026-12-06",
+ "tomorrow": "2026-12-07",
  "sources": {
   "statcan": {
    "latest": "2026-10",
-   "retrieved_at": "2026-12-05"
+   "retrieved_at": "2026-12-06"
   },
   "ontario": {
    "latest": "2026-11-30",
-   "retrieved_at": "2026-12-05"
+   "retrieved_at": "2026-12-06"
   },
   "regie": {
    "latest": "2026-12-04",
-   "retrieved_at": "2026-12-05"
+   "retrieved_at": "2026-12-06"
   },
   "atlantic": {
-   "latest": "2026-12-05",
-   "retrieved_at": "2026-12-05"
+   "latest": "2026-12-06",
+   "retrieved_at": "2026-12-06"
   }
  },
  "signal": {
@@ -86,7 +86,7 @@
      },
      "est": {
       "value": 155,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.9,
       "sigDelta": 5,
       "sigFrom": "2026-12-02",
@@ -125,7 +125,7 @@
      },
      "est": {
       "value": 185.8,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.9,
       "sigDelta": 5,
       "sigFrom": "2026-12-02",
@@ -164,7 +164,7 @@
      },
      "est": {
       "value": 215.7,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.5,
       "sigDelta": 0,
       "sigFrom": null,
@@ -213,7 +213,7 @@
      },
      "est": {
       "value": 154.7,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.9,
       "sigDelta": 5,
       "sigFrom": "2026-12-02",
@@ -246,7 +246,7 @@
      },
      "est": {
       "value": 185.9,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.9,
       "sigDelta": 5,
       "sigFrom": "2026-12-02",
@@ -279,7 +279,7 @@
      },
      "est": {
       "value": 217.6,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.5,
       "sigDelta": 0,
       "sigFrom": null,
@@ -325,7 +325,7 @@
      },
      "est": {
       "value": 154.7,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.9,
       "sigDelta": 5,
       "sigFrom": "2026-12-02",
@@ -358,7 +358,7 @@
      },
      "est": {
       "value": 185.9,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.9,
       "sigDelta": 5,
       "sigFrom": "2026-12-02",
@@ -391,7 +391,7 @@
      },
      "est": {
       "value": 217.6,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.5,
       "sigDelta": 0,
       "sigFrom": null,
@@ -437,7 +437,7 @@
      },
      "est": {
       "value": 155.3,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.9,
       "sigDelta": 5,
       "sigFrom": "2026-12-02",
@@ -470,7 +470,7 @@
      },
      "est": {
       "value": 185.6,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.9,
       "sigDelta": 5,
       "sigFrom": "2026-12-02",
@@ -503,7 +503,7 @@
      },
      "est": {
       "value": 213.7,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.5,
       "sigDelta": 0,
       "sigFrom": null,
@@ -549,7 +549,7 @@
      },
      "est": {
       "value": 153,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.9,
       "sigDelta": 5,
       "sigFrom": "2026-12-02",
@@ -582,7 +582,7 @@
      },
      "est": {
       "value": 183.3,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.9,
       "sigDelta": 5,
       "sigFrom": "2026-12-02",
@@ -615,7 +615,7 @@
      },
      "est": {
       "value": 216.1,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.5,
       "sigDelta": 0,
       "sigFrom": null,
@@ -661,7 +661,7 @@
      },
      "est": {
       "value": 153,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.9,
       "sigDelta": 5,
       "sigFrom": "2026-12-02",
@@ -694,7 +694,7 @@
      },
      "est": {
       "value": 183.3,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.9,
       "sigDelta": 5,
       "sigFrom": "2026-12-02",
@@ -727,7 +727,7 @@
      },
      "est": {
       "value": 216.1,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.5,
       "sigDelta": 0,
       "sigFrom": null,
@@ -773,7 +773,7 @@
      },
      "est": {
       "value": 153,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.9,
       "sigDelta": 5,
       "sigFrom": "2026-12-02",
@@ -806,7 +806,7 @@
      },
      "est": {
       "value": 183.3,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.9,
       "sigDelta": 5,
       "sigFrom": "2026-12-02",
@@ -839,7 +839,7 @@
      },
      "est": {
       "value": 216.1,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.5,
       "sigDelta": 0,
       "sigFrom": null,
@@ -885,7 +885,7 @@
      },
      "est": {
       "value": 148.2,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.9,
       "sigDelta": 5,
       "sigFrom": "2026-12-02",
@@ -921,7 +921,7 @@
      },
      "est": {
       "value": 177.4,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.9,
       "sigDelta": 5,
       "sigFrom": "2026-12-02",
@@ -954,7 +954,7 @@
      },
      "est": {
       "value": 219.3,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.5,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1000,7 +1000,7 @@
      },
      "est": {
       "value": 155.7,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.9,
       "sigDelta": 5,
       "sigFrom": "2026-12-02",
@@ -1033,7 +1033,7 @@
      },
      "est": {
       "value": 186.5,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.9,
       "sigDelta": 5,
       "sigFrom": "2026-12-02",
@@ -1066,7 +1066,7 @@
      },
      "est": {
       "value": 212.3,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.5,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1112,7 +1112,7 @@
      },
      "est": {
       "value": 152.3,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.9,
       "sigDelta": 5,
       "sigFrom": "2026-12-02",
@@ -1145,7 +1145,7 @@
      },
      "est": {
       "value": 182.2,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.9,
       "sigDelta": 5,
       "sigFrom": "2026-12-02",
@@ -1178,7 +1178,7 @@
      },
      "est": {
       "value": 211.9,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.5,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1224,7 +1224,7 @@
      },
      "est": {
       "value": 148.2,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.9,
       "sigDelta": 5,
       "sigFrom": "2026-12-02",
@@ -1257,7 +1257,7 @@
      },
      "est": {
       "value": 177.9,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.9,
       "sigDelta": 5,
       "sigFrom": "2026-12-02",
@@ -1290,7 +1290,7 @@
      },
      "est": {
       "value": 221.6,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 1.5,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1336,7 +1336,7 @@
      },
      "est": {
       "value": 167.9,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 0,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1372,7 +1372,7 @@
      },
      "est": {
       "value": 193.8,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -26.9,
       "sigDelta": 5,
       "sigFrom": "2026-12-02",
@@ -1405,7 +1405,7 @@
      },
      "est": {
       "value": 248.9,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -38.3,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1451,7 +1451,7 @@
      },
      "est": {
       "value": 167.1,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 0,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1484,7 +1484,7 @@
      },
      "est": {
       "value": 193.8,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -26.9,
       "sigDelta": 5,
       "sigFrom": "2026-12-02",
@@ -1517,7 +1517,7 @@
      },
      "est": {
       "value": 248.9,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -38.3,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1563,7 +1563,7 @@
      },
      "est": {
       "value": 156.4,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 0,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1599,7 +1599,7 @@
      },
      "est": {
       "value": 191.4,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -26.9,
       "sigDelta": 5,
       "sigFrom": "2026-12-02",
@@ -1632,7 +1632,7 @@
      },
      "est": {
       "value": 245.6,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -38.3,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1678,7 +1678,7 @@
      },
      "est": {
       "value": 140.7,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 0,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1716,7 +1716,7 @@
      },
      "est": {
       "value": 156.9,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 0,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1754,7 +1754,7 @@
      },
      "est": {
       "value": 173.2,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1787,7 +1787,7 @@
      },
      "est": {
       "value": 199.5,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1820,7 +1820,7 @@
      },
      "est": {
       "value": 240.8,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -42.9,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1866,7 +1866,7 @@
      },
      "est": {
       "value": 173.2,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1899,7 +1899,7 @@
      },
      "est": {
       "value": 199.5,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1932,7 +1932,7 @@
      },
      "est": {
       "value": 240.8,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -42.9,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1978,7 +1978,7 @@
      },
      "est": {
       "value": 166.1,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2011,7 +2011,7 @@
      },
      "est": {
       "value": 192.9,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2044,7 +2044,7 @@
      },
      "est": {
       "value": 235.3,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -42.9,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2102,7 +2102,7 @@
      },
      "est": {
       "value": 124.2,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2135,7 +2135,7 @@
      },
      "est": {
       "value": 150.4,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2168,7 +2168,7 @@
      },
      "est": {
       "value": 186.2,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -42.9,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2214,7 +2214,7 @@
      },
      "est": {
       "value": 121.8,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2247,7 +2247,7 @@
      },
      "est": {
       "value": 149.1,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2280,7 +2280,7 @@
      },
      "est": {
       "value": 183.6,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -42.9,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2326,7 +2326,7 @@
      },
      "est": {
       "value": 145.2,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2359,7 +2359,7 @@
      },
      "est": {
       "value": 171.2,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2392,7 +2392,7 @@
      },
      "est": {
       "value": 204,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -42.9,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2438,7 +2438,7 @@
      },
      "est": {
       "value": 140.8,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2471,7 +2471,7 @@
      },
      "est": {
       "value": 167.2,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2504,7 +2504,7 @@
      },
      "est": {
       "value": 200.8,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -42.9,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2550,7 +2550,7 @@
      },
      "est": {
       "value": 139.3,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2583,7 +2583,7 @@
      },
      "est": {
       "value": 165.7,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2616,7 +2616,7 @@
      },
      "est": {
       "value": 204.2,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -42.9,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2662,7 +2662,7 @@
      },
      "est": {
       "value": 157,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 0,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2698,7 +2698,7 @@
      },
      "est": {
       "value": 182.3,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -26.9,
       "sigDelta": 5,
       "sigFrom": "2026-12-02",
@@ -2731,7 +2731,7 @@
      },
      "est": {
       "value": 220.1,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 0,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2773,14 +2773,14 @@
     "regular": {
      "latest": {
       "value": 155.9,
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "kind": "week",
       "src": "atlantic",
       "key": "nb"
      },
      "est": {
       "value": 155.9,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 0,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2809,14 +2809,14 @@
     "premium": {
      "latest": {
       "value": 182,
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "kind": "week",
       "src": "atlantic",
       "key": "nb"
      },
      "est": {
       "value": 182,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 0,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2844,15 +2844,15 @@
     },
     "diesel": {
      "latest": {
-      "value": 228.8,
-      "date": "2026-12-04",
+      "value": 215.2,
+      "date": "2026-12-06",
       "kind": "week",
       "src": "atlantic",
       "key": "nb"
      },
      "est": {
-      "value": 228.8,
-      "target": "2026-12-06",
+      "value": 215.2,
+      "target": "2026-12-07",
       "rackDelta": 0,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2901,7 +2901,7 @@
      },
      "est": {
       "value": 158,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 0,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2937,7 +2937,7 @@
      },
      "est": {
       "value": 191,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": -26.9,
       "sigDelta": 5,
       "sigFrom": "2026-12-02",
@@ -2970,7 +2970,7 @@
      },
      "est": {
       "value": 213.6,
-      "target": "2026-12-06",
+      "target": "2026-12-07",
       "rackDelta": 0,
       "sigDelta": 0,
       "sigFrom": null,
