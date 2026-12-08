@@ -1,27 +1,27 @@
 {
  "_lisezmoi": "Généré par scripts/build-snapshot.ts à chaque build : ne pas modifier à la main.",
- "today": "2026-12-06",
- "tomorrow": "2026-12-07",
+ "today": "2026-12-07",
+ "tomorrow": "2026-12-08",
  "sources": {
   "statcan": {
    "latest": "2026-10",
-   "retrieved_at": "2026-12-06"
+   "retrieved_at": "2026-12-08"
   },
   "ontario": {
    "latest": "2026-11-30",
-   "retrieved_at": "2026-12-06"
+   "retrieved_at": "2026-12-08"
   },
   "regie": {
-   "latest": "2026-12-04",
-   "retrieved_at": "2026-12-06"
+   "latest": "2026-12-07",
+   "retrieved_at": "2026-12-08"
   },
   "atlantic": {
-   "latest": "2026-12-06",
-   "retrieved_at": "2026-12-06"
+   "latest": "2026-12-08",
+   "retrieved_at": "2026-12-08"
   }
  },
  "signal": {
-  "date": "2026-12-04"
+  "date": "2026-12-07"
  },
  "racks": {
   "toronto": {
@@ -85,12 +85,12 @@
       ]
      },
      "est": {
-      "value": 155,
-      "target": "2026-12-07",
+      "value": 151,
+      "target": "2026-12-08",
       "rackDelta": 1.9,
-      "sigDelta": 5,
+      "sigDelta": 1.5,
       "sigFrom": "2026-12-02",
-      "sigTo": "2026-12-04",
+      "sigTo": "2026-12-07",
       "taxDelta": 0,
       "rackNowLast": "2026-12-02",
       "rackRef": 108.8,
@@ -98,7 +98,7 @@
      },
      "bt": {
       "n": 146,
-      "mae": 2.5,
+      "mae": 2.4,
       "maeNaive": 3.9,
       "p90": 5.3,
       "from": "2024-01-02",
@@ -124,12 +124,12 @@
       ]
      },
      "est": {
-      "value": 185.8,
-      "target": "2026-12-07",
+      "value": 181.8,
+      "target": "2026-12-08",
       "rackDelta": 1.9,
-      "sigDelta": 5,
+      "sigDelta": 1.5,
       "sigFrom": "2026-12-02",
-      "sigTo": "2026-12-04",
+      "sigTo": "2026-12-07",
       "taxDelta": 0,
       "rackNowLast": "2026-12-02",
       "rackRef": 108.8,
@@ -137,9 +137,9 @@
      },
      "bt": {
       "n": 146,
-      "mae": 2.6,
+      "mae": 2.5,
       "maeNaive": 4,
-      "p90": 6,
+      "p90": 5.5,
       "from": "2024-01-02",
       "to": "2026-11-30",
       "kind": "week"
@@ -164,7 +164,7 @@
      },
      "est": {
       "value": 215.7,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": 1.5,
       "sigDelta": 0,
       "sigFrom": null,
@@ -212,12 +212,12 @@
       "key": "toronto-west"
      },
      "est": {
-      "value": 154.7,
-      "target": "2026-12-07",
+      "value": 150.7,
+      "target": "2026-12-08",
       "rackDelta": 1.9,
-      "sigDelta": 5,
+      "sigDelta": 1.5,
       "sigFrom": "2026-12-02",
-      "sigTo": "2026-12-04",
+      "sigTo": "2026-12-07",
       "taxDelta": 0,
       "rackNowLast": "2026-12-02",
       "rackRef": 108.8,
@@ -225,9 +225,9 @@
      },
      "bt": {
       "n": 146,
-      "mae": 2.6,
+      "mae": 2.5,
       "maeNaive": 3.9,
-      "p90": 5.5,
+      "p90": 5.4,
       "from": "2024-01-02",
       "to": "2026-11-30",
       "kind": "week"
@@ -245,12 +245,12 @@
       "key": "toronto-west"
      },
      "est": {
-      "value": 185.9,
-      "target": "2026-12-07",
+      "value": 181.9,
+      "target": "2026-12-08",
       "rackDelta": 1.9,
-      "sigDelta": 5,
+      "sigDelta": 1.5,
       "sigFrom": "2026-12-02",
-      "sigTo": "2026-12-04",
+      "sigTo": "2026-12-07",
       "taxDelta": 0,
       "rackNowLast": "2026-12-02",
       "rackRef": 108.8,
@@ -258,9 +258,9 @@
      },
      "bt": {
       "n": 146,
-      "mae": 2.7,
+      "mae": 2.6,
       "maeNaive": 4,
-      "p90": 6,
+      "p90": 5.7,
       "from": "2024-01-02",
       "to": "2026-11-30",
       "kind": "week"
@@ -279,7 +279,7 @@
      },
      "est": {
       "value": 217.6,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": 1.5,
       "sigDelta": 0,
       "sigFrom": null,
@@ -324,12 +324,12 @@
       "key": "toronto-west"
      },
      "est": {
-      "value": 154.7,
-      "target": "2026-12-07",
+      "value": 150.7,
+      "target": "2026-12-08",
       "rackDelta": 1.9,
-      "sigDelta": 5,
+      "sigDelta": 1.5,
       "sigFrom": "2026-12-02",
-      "sigTo": "2026-12-04",
+      "sigTo": "2026-12-07",
       "taxDelta": 0,
       "rackNowLast": "2026-12-02",
       "rackRef": 108.8,
@@ -337,9 +337,9 @@
      },
      "bt": {
       "n": 146,
-      "mae": 2.6,
+      "mae": 2.5,
       "maeNaive": 3.9,
-      "p90": 5.5,
+      "p90": 5.4,
       "from": "2024-01-02",
       "to": "2026-11-30",
       "kind": "week"
@@ -357,12 +357,12 @@
       "key": "toronto-west"
      },
      "est": {
-      "value": 185.9,
-      "target": "2026-12-07",
+      "value": 181.9,
+      "target": "2026-12-08",
       "rackDelta": 1.9,
-      "sigDelta": 5,
+      "sigDelta": 1.5,
       "sigFrom": "2026-12-02",
-      "sigTo": "2026-12-04",
+      "sigTo": "2026-12-07",
       "taxDelta": 0,
       "rackNowLast": "2026-12-02",
       "rackRef": 108.8,
@@ -370,9 +370,9 @@
      },
      "bt": {
       "n": 146,
-      "mae": 2.7,
+      "mae": 2.6,
       "maeNaive": 4,
-      "p90": 6,
+      "p90": 5.7,
       "from": "2024-01-02",
       "to": "2026-11-30",
       "kind": "week"
@@ -391,7 +391,7 @@
      },
      "est": {
       "value": 217.6,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": 1.5,
       "sigDelta": 0,
       "sigFrom": null,
@@ -436,12 +436,12 @@
       "key": "toronto-east"
      },
      "est": {
-      "value": 155.3,
-      "target": "2026-12-07",
+      "value": 151.3,
+      "target": "2026-12-08",
       "rackDelta": 1.9,
-      "sigDelta": 5,
+      "sigDelta": 1.5,
       "sigFrom": "2026-12-02",
-      "sigTo": "2026-12-04",
+      "sigTo": "2026-12-07",
       "taxDelta": 0,
       "rackNowLast": "2026-12-02",
       "rackRef": 108.8,
@@ -449,9 +449,9 @@
      },
      "bt": {
       "n": 146,
-      "mae": 2.5,
+      "mae": 2.3,
       "maeNaive": 3.9,
-      "p90": 5.5,
+      "p90": 5.1,
       "from": "2024-01-02",
       "to": "2026-11-30",
       "kind": "week"
@@ -469,12 +469,12 @@
       "key": "toronto-east"
      },
      "est": {
-      "value": 185.6,
-      "target": "2026-12-07",
+      "value": 181.6,
+      "target": "2026-12-08",
       "rackDelta": 1.9,
-      "sigDelta": 5,
+      "sigDelta": 1.5,
       "sigFrom": "2026-12-02",
-      "sigTo": "2026-12-04",
+      "sigTo": "2026-12-07",
       "taxDelta": 0,
       "rackNowLast": "2026-12-02",
       "rackRef": 108.8,
@@ -482,9 +482,9 @@
      },
      "bt": {
       "n": 146,
-      "mae": 2.6,
+      "mae": 2.5,
       "maeNaive": 4,
-      "p90": 6,
+      "p90": 5.5,
       "from": "2024-01-02",
       "to": "2026-11-30",
       "kind": "week"
@@ -503,7 +503,7 @@
      },
      "est": {
       "value": 213.7,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": 1.5,
       "sigDelta": 0,
       "sigFrom": null,
@@ -548,12 +548,12 @@
       "key": "ontario-south"
      },
      "est": {
-      "value": 153,
-      "target": "2026-12-07",
+      "value": 149,
+      "target": "2026-12-08",
       "rackDelta": 1.9,
-      "sigDelta": 5,
+      "sigDelta": 1.5,
       "sigFrom": "2026-12-02",
-      "sigTo": "2026-12-04",
+      "sigTo": "2026-12-07",
       "taxDelta": 0,
       "rackNowLast": "2026-12-02",
       "rackRef": 108.8,
@@ -561,9 +561,9 @@
      },
      "bt": {
       "n": 146,
-      "mae": 2.4,
+      "mae": 2.2,
       "maeNaive": 3.8,
-      "p90": 5.4,
+      "p90": 5.3,
       "from": "2024-01-02",
       "to": "2026-11-30",
       "kind": "week"
@@ -581,12 +581,12 @@
       "key": "ontario-south"
      },
      "est": {
-      "value": 183.3,
-      "target": "2026-12-07",
+      "value": 179.3,
+      "target": "2026-12-08",
       "rackDelta": 1.9,
-      "sigDelta": 5,
+      "sigDelta": 1.5,
       "sigFrom": "2026-12-02",
-      "sigTo": "2026-12-04",
+      "sigTo": "2026-12-07",
       "taxDelta": 0,
       "rackNowLast": "2026-12-02",
       "rackRef": 108.8,
@@ -594,9 +594,9 @@
      },
      "bt": {
       "n": 146,
-      "mae": 2.5,
+      "mae": 2.4,
       "maeNaive": 3.9,
-      "p90": 5.7,
+      "p90": 5.5,
       "from": "2024-01-02",
       "to": "2026-11-30",
       "kind": "week"
@@ -615,7 +615,7 @@
      },
      "est": {
       "value": 216.1,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": 1.5,
       "sigDelta": 0,
       "sigFrom": null,
@@ -660,12 +660,12 @@
       "key": "ontario-south"
      },
      "est": {
-      "value": 153,
-      "target": "2026-12-07",
+      "value": 149,
+      "target": "2026-12-08",
       "rackDelta": 1.9,
-      "sigDelta": 5,
+      "sigDelta": 1.5,
       "sigFrom": "2026-12-02",
-      "sigTo": "2026-12-04",
+      "sigTo": "2026-12-07",
       "taxDelta": 0,
       "rackNowLast": "2026-12-02",
       "rackRef": 108.8,
@@ -673,9 +673,9 @@
      },
      "bt": {
       "n": 146,
-      "mae": 2.4,
+      "mae": 2.2,
       "maeNaive": 3.8,
-      "p90": 5.4,
+      "p90": 5.3,
       "from": "2024-01-02",
       "to": "2026-11-30",
       "kind": "week"
@@ -693,12 +693,12 @@
       "key": "ontario-south"
      },
      "est": {
-      "value": 183.3,
-      "target": "2026-12-07",
+      "value": 179.3,
+      "target": "2026-12-08",
       "rackDelta": 1.9,
-      "sigDelta": 5,
+      "sigDelta": 1.5,
       "sigFrom": "2026-12-02",
-      "sigTo": "2026-12-04",
+      "sigTo": "2026-12-07",
       "taxDelta": 0,
       "rackNowLast": "2026-12-02",
       "rackRef": 108.8,
@@ -706,9 +706,9 @@
      },
      "bt": {
       "n": 146,
-      "mae": 2.5,
+      "mae": 2.4,
       "maeNaive": 3.9,
-      "p90": 5.7,
+      "p90": 5.5,
       "from": "2024-01-02",
       "to": "2026-11-30",
       "kind": "week"
@@ -727,7 +727,7 @@
      },
      "est": {
       "value": 216.1,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": 1.5,
       "sigDelta": 0,
       "sigFrom": null,
@@ -772,12 +772,12 @@
       "key": "ontario-south"
      },
      "est": {
-      "value": 153,
-      "target": "2026-12-07",
+      "value": 149,
+      "target": "2026-12-08",
       "rackDelta": 1.9,
-      "sigDelta": 5,
+      "sigDelta": 1.5,
       "sigFrom": "2026-12-02",
-      "sigTo": "2026-12-04",
+      "sigTo": "2026-12-07",
       "taxDelta": 0,
       "rackNowLast": "2026-12-02",
       "rackRef": 108.8,
@@ -785,9 +785,9 @@
      },
      "bt": {
       "n": 146,
-      "mae": 2.4,
+      "mae": 2.2,
       "maeNaive": 3.8,
-      "p90": 5.4,
+      "p90": 5.3,
       "from": "2024-01-02",
       "to": "2026-11-30",
       "kind": "week"
@@ -805,12 +805,12 @@
       "key": "ontario-south"
      },
      "est": {
-      "value": 183.3,
-      "target": "2026-12-07",
+      "value": 179.3,
+      "target": "2026-12-08",
       "rackDelta": 1.9,
-      "sigDelta": 5,
+      "sigDelta": 1.5,
       "sigFrom": "2026-12-02",
-      "sigTo": "2026-12-04",
+      "sigTo": "2026-12-07",
       "taxDelta": 0,
       "rackNowLast": "2026-12-02",
       "rackRef": 108.8,
@@ -818,9 +818,9 @@
      },
      "bt": {
       "n": 146,
-      "mae": 2.5,
+      "mae": 2.4,
       "maeNaive": 3.9,
-      "p90": 5.7,
+      "p90": 5.5,
       "from": "2024-01-02",
       "to": "2026-11-30",
       "kind": "week"
@@ -839,7 +839,7 @@
      },
      "est": {
       "value": 216.1,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": 1.5,
       "sigDelta": 0,
       "sigFrom": null,
@@ -884,12 +884,12 @@
       "key": "ottawa"
      },
      "est": {
-      "value": 148.2,
-      "target": "2026-12-07",
+      "value": 144.2,
+      "target": "2026-12-08",
       "rackDelta": 1.9,
-      "sigDelta": 5,
+      "sigDelta": 1.5,
       "sigFrom": "2026-12-02",
-      "sigTo": "2026-12-04",
+      "sigTo": "2026-12-07",
       "taxDelta": 0,
       "rackNowLast": "2026-12-02",
       "rackRef": 108.8,
@@ -897,9 +897,9 @@
      },
      "bt": {
       "n": 146,
-      "mae": 2.6,
+      "mae": 2.4,
       "maeNaive": 3.9,
-      "p90": 5.7,
+      "p90": 5.5,
       "from": "2024-01-02",
       "to": "2026-11-30",
       "kind": "week"
@@ -920,12 +920,12 @@
       "key": "ottawa"
      },
      "est": {
-      "value": 177.4,
-      "target": "2026-12-07",
+      "value": 173.4,
+      "target": "2026-12-08",
       "rackDelta": 1.9,
-      "sigDelta": 5,
+      "sigDelta": 1.5,
       "sigFrom": "2026-12-02",
-      "sigTo": "2026-12-04",
+      "sigTo": "2026-12-07",
       "taxDelta": 0,
       "rackNowLast": "2026-12-02",
       "rackRef": 108.8,
@@ -933,9 +933,9 @@
      },
      "bt": {
       "n": 146,
-      "mae": 2.8,
+      "mae": 2.6,
       "maeNaive": 4,
-      "p90": 6.3,
+      "p90": 5.8,
       "from": "2024-01-02",
       "to": "2026-11-30",
       "kind": "week"
@@ -954,7 +954,7 @@
      },
      "est": {
       "value": 219.3,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": 1.5,
       "sigDelta": 0,
       "sigFrom": null,
@@ -999,12 +999,12 @@
       "key": "london"
      },
      "est": {
-      "value": 155.7,
-      "target": "2026-12-07",
+      "value": 151.7,
+      "target": "2026-12-08",
       "rackDelta": 1.9,
-      "sigDelta": 5,
+      "sigDelta": 1.5,
       "sigFrom": "2026-12-02",
-      "sigTo": "2026-12-04",
+      "sigTo": "2026-12-07",
       "taxDelta": 0,
       "rackNowLast": "2026-12-02",
       "rackRef": 108.8,
@@ -1012,9 +1012,9 @@
      },
      "bt": {
       "n": 146,
-      "mae": 2.6,
+      "mae": 2.4,
       "maeNaive": 3.8,
-      "p90": 5.6,
+      "p90": 5.3,
       "from": "2024-01-02",
       "to": "2026-11-30",
       "kind": "week"
@@ -1032,12 +1032,12 @@
       "key": "london"
      },
      "est": {
-      "value": 186.5,
-      "target": "2026-12-07",
+      "value": 182.5,
+      "target": "2026-12-08",
       "rackDelta": 1.9,
-      "sigDelta": 5,
+      "sigDelta": 1.5,
       "sigFrom": "2026-12-02",
-      "sigTo": "2026-12-04",
+      "sigTo": "2026-12-07",
       "taxDelta": 0,
       "rackNowLast": "2026-12-02",
       "rackRef": 108.8,
@@ -1045,9 +1045,9 @@
      },
      "bt": {
       "n": 146,
-      "mae": 2.7,
+      "mae": 2.6,
       "maeNaive": 3.9,
-      "p90": 6.3,
+      "p90": 6,
       "from": "2024-01-02",
       "to": "2026-11-30",
       "kind": "week"
@@ -1066,7 +1066,7 @@
      },
      "est": {
       "value": 212.3,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": 1.5,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1111,12 +1111,12 @@
       "key": "windsor"
      },
      "est": {
-      "value": 152.3,
-      "target": "2026-12-07",
+      "value": 148.3,
+      "target": "2026-12-08",
       "rackDelta": 1.9,
-      "sigDelta": 5,
+      "sigDelta": 1.5,
       "sigFrom": "2026-12-02",
-      "sigTo": "2026-12-04",
+      "sigTo": "2026-12-07",
       "taxDelta": 0,
       "rackNowLast": "2026-12-02",
       "rackRef": 108.8,
@@ -1124,9 +1124,9 @@
      },
      "bt": {
       "n": 146,
-      "mae": 2.5,
+      "mae": 2.3,
       "maeNaive": 3.8,
-      "p90": 5,
+      "p90": 4.9,
       "from": "2024-01-02",
       "to": "2026-11-30",
       "kind": "week"
@@ -1144,12 +1144,12 @@
       "key": "windsor"
      },
      "est": {
-      "value": 182.2,
-      "target": "2026-12-07",
+      "value": 178.2,
+      "target": "2026-12-08",
       "rackDelta": 1.9,
-      "sigDelta": 5,
+      "sigDelta": 1.5,
       "sigFrom": "2026-12-02",
-      "sigTo": "2026-12-04",
+      "sigTo": "2026-12-07",
       "taxDelta": 0,
       "rackNowLast": "2026-12-02",
       "rackRef": 108.8,
@@ -1157,9 +1157,9 @@
      },
      "bt": {
       "n": 146,
-      "mae": 2.6,
+      "mae": 2.4,
       "maeNaive": 3.8,
-      "p90": 5.7,
+      "p90": 5.2,
       "from": "2024-01-02",
       "to": "2026-11-30",
       "kind": "week"
@@ -1178,7 +1178,7 @@
      },
      "est": {
       "value": 211.9,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": 1.5,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1223,12 +1223,12 @@
       "key": "st-catharines"
      },
      "est": {
-      "value": 148.2,
-      "target": "2026-12-07",
+      "value": 144.2,
+      "target": "2026-12-08",
       "rackDelta": 1.9,
-      "sigDelta": 5,
+      "sigDelta": 1.5,
       "sigFrom": "2026-12-02",
-      "sigTo": "2026-12-04",
+      "sigTo": "2026-12-07",
       "taxDelta": 0,
       "rackNowLast": "2026-12-02",
       "rackRef": 108.8,
@@ -1236,9 +1236,9 @@
      },
      "bt": {
       "n": 146,
-      "mae": 2.4,
+      "mae": 2.2,
       "maeNaive": 3.8,
-      "p90": 5.1,
+      "p90": 4.8,
       "from": "2024-01-02",
       "to": "2026-11-30",
       "kind": "week"
@@ -1256,12 +1256,12 @@
       "key": "st-catharines"
      },
      "est": {
-      "value": 177.9,
-      "target": "2026-12-07",
+      "value": 173.9,
+      "target": "2026-12-08",
       "rackDelta": 1.9,
-      "sigDelta": 5,
+      "sigDelta": 1.5,
       "sigFrom": "2026-12-02",
-      "sigTo": "2026-12-04",
+      "sigTo": "2026-12-07",
       "taxDelta": 0,
       "rackNowLast": "2026-12-02",
       "rackRef": 108.8,
@@ -1269,9 +1269,9 @@
      },
      "bt": {
       "n": 146,
-      "mae": 2.5,
+      "mae": 2.3,
       "maeNaive": 3.9,
-      "p90": 5.7,
+      "p90": 5.1,
       "from": "2024-01-02",
       "to": "2026-11-30",
       "kind": "week"
@@ -1290,7 +1290,7 @@
      },
      "est": {
       "value": 221.6,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": 1.5,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1328,15 +1328,15 @@
    "fuels": {
     "regular": {
      "latest": {
-      "value": 167.9,
-      "date": "2026-12-04",
+      "value": 163.9,
+      "date": "2026-12-07",
       "kind": "day",
       "src": "regie",
       "key": "montreal"
      },
      "est": {
-      "value": 167.9,
-      "target": "2026-12-07",
+      "value": 163.9,
+      "target": "2026-12-08",
       "rackDelta": 0,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1347,12 +1347,12 @@
       "rackNow": 110.7
      },
      "bt": {
-      "n": 212,
+      "n": 234,
       "mae": 2.2,
       "maeNaive": 2.2,
       "p90": 5.4,
       "from": "2026-01-05",
-      "to": "2026-12-04",
+      "to": "2026-12-07",
       "kind": "day"
      },
      "isMax": false,
@@ -1371,12 +1371,12 @@
       "key": "montreal"
      },
      "est": {
-      "value": 193.8,
-      "target": "2026-12-07",
+      "value": 189.8,
+      "target": "2026-12-08",
       "rackDelta": -26.9,
-      "sigDelta": 5,
+      "sigDelta": 1.5,
       "sigFrom": "2026-12-02",
-      "sigTo": "2026-12-04",
+      "sigTo": "2026-12-07",
       "taxDelta": 0,
       "rackNowLast": "2026-12-02",
       "rackRef": 137.6,
@@ -1405,7 +1405,7 @@
      },
      "est": {
       "value": 248.9,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": -38.3,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1443,15 +1443,15 @@
    "fuels": {
     "regular": {
      "latest": {
-      "value": 167.1,
-      "date": "2026-12-04",
+      "value": 163.2,
+      "date": "2026-12-07",
       "kind": "day",
       "src": "regie",
       "key": "laval"
      },
      "est": {
-      "value": 167.1,
-      "target": "2026-12-07",
+      "value": 163.2,
+      "target": "2026-12-08",
       "rackDelta": 0,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1462,12 +1462,12 @@
       "rackNow": 110.7
      },
      "bt": {
-      "n": 212,
-      "mae": 2.1,
-      "maeNaive": 2.1,
+      "n": 234,
+      "mae": 2.2,
+      "maeNaive": 2.2,
       "p90": 5.4,
       "from": "2026-01-05",
-      "to": "2026-12-04",
+      "to": "2026-12-07",
       "kind": "day"
      },
      "isMax": false,
@@ -1483,12 +1483,12 @@
       "key": "montreal"
      },
      "est": {
-      "value": 193.8,
-      "target": "2026-12-07",
+      "value": 189.8,
+      "target": "2026-12-08",
       "rackDelta": -26.9,
-      "sigDelta": 5,
+      "sigDelta": 1.5,
       "sigFrom": "2026-12-02",
-      "sigTo": "2026-12-04",
+      "sigTo": "2026-12-07",
       "taxDelta": 0,
       "rackNowLast": "2026-12-02",
       "rackRef": 137.6,
@@ -1517,7 +1517,7 @@
      },
      "est": {
       "value": 248.9,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": -38.3,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1555,15 +1555,15 @@
    "fuels": {
     "regular": {
      "latest": {
-      "value": 156.4,
-      "date": "2026-12-04",
+      "value": 155.8,
+      "date": "2026-12-07",
       "kind": "day",
       "src": "regie",
       "key": "capitale-nationale"
      },
      "est": {
-      "value": 156.4,
-      "target": "2026-12-07",
+      "value": 155.8,
+      "target": "2026-12-08",
       "rackDelta": 0,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1574,12 +1574,12 @@
       "rackNow": 110.7
      },
      "bt": {
-      "n": 212,
-      "mae": 1.2,
-      "maeNaive": 1.2,
+      "n": 234,
+      "mae": 1.3,
+      "maeNaive": 1.3,
       "p90": 3,
       "from": "2026-01-05",
-      "to": "2026-12-04",
+      "to": "2026-12-07",
       "kind": "day"
      },
      "isMax": false,
@@ -1598,12 +1598,12 @@
       "key": "quebec"
      },
      "est": {
-      "value": 191.4,
-      "target": "2026-12-07",
+      "value": 187.4,
+      "target": "2026-12-08",
       "rackDelta": -26.9,
-      "sigDelta": 5,
+      "sigDelta": 1.5,
       "sigFrom": "2026-12-02",
-      "sigTo": "2026-12-04",
+      "sigTo": "2026-12-07",
       "taxDelta": 0,
       "rackNowLast": "2026-12-02",
       "rackRef": 137.6,
@@ -1632,7 +1632,7 @@
      },
      "est": {
       "value": 245.6,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": -38.3,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1670,15 +1670,15 @@
    "fuels": {
     "regular": {
      "latest": {
-      "value": 140.7,
-      "date": "2026-12-04",
+      "value": 135.9,
+      "date": "2026-12-07",
       "kind": "day",
       "src": "regie",
       "key": "gatineau"
      },
      "est": {
-      "value": 140.7,
-      "target": "2026-12-07",
+      "value": 135.9,
+      "target": "2026-12-08",
       "rackDelta": 0,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1708,15 +1708,15 @@
    "fuels": {
     "regular": {
      "latest": {
-      "value": 156.9,
-      "date": "2026-12-04",
+      "value": 155.9,
+      "date": "2026-12-07",
       "kind": "day",
       "src": "regie",
       "key": "sherbrooke"
      },
      "est": {
-      "value": 156.9,
-      "target": "2026-12-07",
+      "value": 155.9,
+      "target": "2026-12-08",
       "rackDelta": 0,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1754,7 +1754,7 @@
      },
      "est": {
       "value": 173.2,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1787,7 +1787,7 @@
      },
      "est": {
       "value": 199.5,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1820,7 +1820,7 @@
      },
      "est": {
       "value": 240.8,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": -42.9,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1866,7 +1866,7 @@
      },
      "est": {
       "value": 173.2,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1899,7 +1899,7 @@
      },
      "est": {
       "value": 199.5,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1932,7 +1932,7 @@
      },
      "est": {
       "value": 240.8,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": -42.9,
       "sigDelta": 0,
       "sigFrom": null,
@@ -1978,7 +1978,7 @@
      },
      "est": {
       "value": 166.1,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2011,7 +2011,7 @@
      },
      "est": {
       "value": 192.9,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2044,7 +2044,7 @@
      },
      "est": {
       "value": 235.3,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": -42.9,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2102,7 +2102,7 @@
      },
      "est": {
       "value": 124.2,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2135,7 +2135,7 @@
      },
      "est": {
       "value": 150.4,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2168,7 +2168,7 @@
      },
      "est": {
       "value": 186.2,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": -42.9,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2214,7 +2214,7 @@
      },
      "est": {
       "value": 121.8,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2247,7 +2247,7 @@
      },
      "est": {
       "value": 149.1,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2280,7 +2280,7 @@
      },
      "est": {
       "value": 183.6,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": -42.9,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2326,7 +2326,7 @@
      },
      "est": {
       "value": 145.2,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2359,7 +2359,7 @@
      },
      "est": {
       "value": 171.2,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2392,7 +2392,7 @@
      },
      "est": {
       "value": 204,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": -42.9,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2438,7 +2438,7 @@
      },
      "est": {
       "value": 140.8,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2471,7 +2471,7 @@
      },
      "est": {
       "value": 167.2,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2504,7 +2504,7 @@
      },
      "est": {
       "value": 200.8,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": -42.9,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2550,7 +2550,7 @@
      },
      "est": {
       "value": 139.3,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2583,7 +2583,7 @@
      },
      "est": {
       "value": 165.7,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": -32.1,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2616,7 +2616,7 @@
      },
      "est": {
       "value": 204.2,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": -42.9,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2662,7 +2662,7 @@
      },
      "est": {
       "value": 157,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": 0,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2697,12 +2697,12 @@
       "key": "halifax"
      },
      "est": {
-      "value": 182.3,
-      "target": "2026-12-07",
+      "value": 178.3,
+      "target": "2026-12-08",
       "rackDelta": -26.9,
-      "sigDelta": 5,
+      "sigDelta": 1.5,
       "sigFrom": "2026-12-02",
-      "sigTo": "2026-12-04",
+      "sigTo": "2026-12-07",
       "taxDelta": 0,
       "rackNowLast": "2026-12-02",
       "rackRef": 137.6,
@@ -2731,7 +2731,7 @@
      },
      "est": {
       "value": 220.1,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": 0,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2780,7 +2780,7 @@
      },
      "est": {
       "value": 155.9,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": 0,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2816,7 +2816,7 @@
      },
      "est": {
       "value": 182,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": 0,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2852,7 +2852,7 @@
      },
      "est": {
       "value": 215.2,
-      "target": "2026-12-07",
+      "target": "2026-12-08",
       "rackDelta": 0,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2893,15 +2893,15 @@
    "fuels": {
     "regular": {
      "latest": {
-      "value": 158,
-      "date": "2026-12-05",
+      "value": 155.5,
+      "date": "2026-12-08",
       "kind": "week",
       "src": "atlantic",
       "key": "nl-zone1"
      },
      "est": {
-      "value": 158,
-      "target": "2026-12-07",
+      "value": 155.5,
+      "target": "2026-12-08",
       "rackDelta": 0,
       "sigDelta": 0,
       "sigFrom": null,
@@ -2936,12 +2936,12 @@
       "key": "st-johns"
      },
      "est": {
-      "value": 191,
-      "target": "2026-12-07",
+      "value": 187,
+      "target": "2026-12-08",
       "rackDelta": -26.9,
-      "sigDelta": 5,
+      "sigDelta": 1.5,
       "sigFrom": "2026-12-02",
-      "sigTo": "2026-12-04",
+      "sigTo": "2026-12-07",
       "taxDelta": 0,
       "rackNowLast": "2026-12-02",
       "rackRef": 137.6,
@@ -2962,15 +2962,15 @@
     },
     "diesel": {
      "latest": {
-      "value": 213.6,
-      "date": "2026-12-05",
+      "value": 207.3,
+      "date": "2026-12-08",
       "kind": "week",
       "src": "atlantic",
       "key": "nl-zone1"
      },
      "est": {
-      "value": 213.6,
-      "target": "2026-12-07",
+      "value": 207.3,
+      "target": "2026-12-08",
       "rackDelta": 0,
       "sigDelta": 0,
       "sigFrom": null,
