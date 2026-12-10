@@ -3,9 +3,14 @@ name: Daily data update and deploy
 # Chaque jour vers 10 h (heure de l'Est) : la Régie de l'énergie a publié son relevé du matin, l'Ontario ses prix de gros,
 # les régulateurs de l'Atlantique leurs prix maximaux. Les séries mises à jour sont versionnées, puis le site est
 # reconstruit (estimations du lendemain comprises) et publié sur GitHub Pages.
+# La file GitHub retarde les tâches planifiées de 7 à 15 h (audit du 2026-12-10) : quatre passages à minute non ronde,
+# le commit ne se fait que si les données ont changé.
 on:
   schedule:
-    - cron: "15 14 * * *"
+    - cron: "23 11 * * *"
+    - cron: "23 15 * * *"
+    - cron: "23 19 * * *"
+    - cron: "23 23 * * *"
   push:
     branches: [main]
   workflow_dispatch:

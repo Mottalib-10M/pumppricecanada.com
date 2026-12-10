@@ -8,6 +8,8 @@ export const CURRENCY = 'CAD';
 export const YEAR = 2026;
 /** Année de création du site — signal d'ancienneté (RECETTE §8.0). */
 export const SITE_FOUNDED = '2026';
+/** Mise en ligne du site : datePublished fixe (IV.8.2), hors de la ligne LAST_UPDATED réécrite par build-snapshot. */
+export const PUBLISHED = '2026-10-23';
 export const LAST_UPDATED = '2026-12-10';
 export const AUTHOR_NAME = 'Radif Partners';
 export const AUTHOR_ROLE: Record<string, string> = {"en": "Independent publisher of Canadian pump-price estimates built on Statistics Canada, Ontario and Régie de l'énergie price series and on federal and provincial fuel tax rates", "fr": "Éditeur indépendant d'estimations du prix à la pompe au Canada, construites sur les séries de Statistique Canada, de l'Ontario et de la Régie de l'énergie et sur les taxes fédérales et provinciales sur les carburants"};

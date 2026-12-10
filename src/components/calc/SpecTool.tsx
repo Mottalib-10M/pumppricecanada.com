@@ -45,11 +45,13 @@ export default function SpecTool({ kind, lang, arg, methodHref, idPrefix = 't' }
     return <NumberField key={i.id} id={id} label={i.label} value={Number(rv[i.id])} onChange={set(i.id)} unit={i.unit} max={i.max} decimals={i.decimals} help={i.help} className={cls} lang={lang} />;
   };
   const main = spec.inputs.filter((i) => !i.adv), adv = spec.inputs.filter((i) => i.adv);
+  // Deux champs ou moins (outil « demain ») : champs côte à côte et résultat dessous, sinon vide de 277 px sous les champs (audit 2026-12-10).
+  const few = main.length <= 2 && adv.length === 0;
   return (
     <div className="rounded-xl border border-navy-200 bg-white p-4 sm:p-5">
       {/* Bureau : deux colonnes égales et champs empilés, sinon grand vide sous les champs à côté d'un résultat étroit et haut (check-rendu, 2026-11-30). */}
-      <div className="grid gap-5 lg:grid-cols-2">
-        <form className="grid content-start grid-cols-1 gap-x-4 gap-y-3 sm:grid-cols-2 lg:grid-cols-1" onSubmit={(e) => e.preventDefault()}>
+      <div className={few ? 'grid gap-5' : 'grid gap-5 lg:grid-cols-2'}>
+        <form className={few ? 'grid content-start grid-cols-1 gap-x-4 gap-y-3 sm:grid-cols-2' : 'grid content-start grid-cols-1 gap-x-4 gap-y-3 sm:grid-cols-2 lg:grid-cols-1'} onSubmit={(e) => e.preventDefault()}>
           {main.map(field)}
           {adv.length > 0 && (
             <details className="sm:col-span-2 lg:col-span-1 rounded-lg border border-navy-200 px-3 py-2">

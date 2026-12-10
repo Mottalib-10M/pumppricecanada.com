@@ -1,4 +1,5 @@
 ---
+import { pageDate } from '../../lib/page-date';
 import PageLayout from '../../layouts/PageLayout.astro';
 import { CLARITY_ID, CONTACT_EMAIL, GA4_ID, LAST_UPDATED, SITE_NAMES } from '../../data/site-config';
 import { route } from '../../i18n/routes';
@@ -29,6 +30,6 @@ const description = GA4_ID ? 'Des témoins de mesure d’audience Google Analyti
     {CLARITY_ID && (<><h2>Microsoft Clarity, sans témoin</h2><p>La stabilité des pages est mesurée avec Microsoft Clarity en mode sans témoin : Clarity ne dépose aucun témoin, chaque page vue reçoit un identifiant à usage unique, le contenu des pages et vos saisies sont masqués. Bloquer <code>clarity.ms</code> l’arrête.</p></>)}
     <h2>Vos saisies</h2>
     <p>Les calculs se font dans votre navigateur : ce que vous saisissez n’est envoyé à aucun serveur et disparaît à la fermeture de la page.</p>
-    <p>Une question : <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. Mise à jour : {LAST_UPDATED}.</p>
+    <p>Une question : <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. Mise à jour : {pageDate(Astro.url.pathname)}.</p>
   </div>
 </PageLayout>
