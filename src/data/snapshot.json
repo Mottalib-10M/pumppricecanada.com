@@ -5,19 +5,19 @@
  "sources": {
   "statcan": {
    "latest": "2026-11",
-   "retrieved_at": "2026-12-16"
+   "retrieved_at": "2026-12-17"
   },
   "ontario": {
    "latest": "2026-12-14",
-   "retrieved_at": "2026-12-16"
+   "retrieved_at": "2026-12-17"
   },
   "regie": {
    "latest": "2026-12-16",
-   "retrieved_at": "2026-12-16"
+   "retrieved_at": "2026-12-17"
   },
   "atlantic": {
    "latest": "2026-12-16",
-   "retrieved_at": "2026-12-16"
+   "retrieved_at": "2026-12-17"
   }
  },
  "signal": {
