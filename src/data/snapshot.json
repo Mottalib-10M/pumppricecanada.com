@@ -5,19 +5,19 @@
  "sources": {
   "statcan": {
    "latest": "2026-11",
-   "retrieved_at": "2026-12-17"
+   "retrieved_at": "2026-12-18"
   },
   "ontario": {
    "latest": "2026-12-14",
-   "retrieved_at": "2026-12-17"
+   "retrieved_at": "2026-12-18"
   },
   "regie": {
    "latest": "2026-12-17",
-   "retrieved_at": "2026-12-17"
+   "retrieved_at": "2026-12-18"
   },
   "atlantic": {
    "latest": "2026-12-17",
-   "retrieved_at": "2026-12-17"
+   "retrieved_at": "2026-12-18"
   }
  },
  "signal": {
@@ -2772,22 +2772,22 @@
    "fuels": {
     "regular": {
      "latest": {
-      "value": 163.8,
-      "date": "2026-11",
-      "kind": "month",
-      "src": "statcan",
-      "key": "saint-john"
+      "value": 155.6,
+      "date": "2026-12-16",
+      "kind": "week",
+      "src": "atlantic",
+      "key": "nb"
      },
      "est": {
-      "value": 152.5,
+      "value": 152.4,
       "target": "2026-12-18",
-      "rackDelta": -9.2,
+      "rackDelta": -2.1,
       "sigDelta": -0.7,
       "sigFrom": "2026-12-16",
       "sigTo": "2026-12-17",
       "taxDelta": 0,
       "rackNowLast": "2026-12-16",
-      "rackRef": 115.9,
+      "rackRef": 108.8,
       "rackNow": 106.7
      },
      "bt": {
@@ -2799,28 +2799,31 @@
       "to": "2026-11",
       "kind": "month"
      },
-     "isMax": false,
-     "regChangesTomorrow": null,
-     "monthly": null
+     "isMax": true,
+     "regChangesTomorrow": true,
+     "monthly": {
+      "date": "2026-11",
+      "value": 163.8
+     }
     },
     "premium": {
      "latest": {
-      "value": 196.1,
-      "date": "2026-11",
-      "kind": "month",
-      "src": "statcan",
-      "key": "saint-john"
+      "value": 180.3,
+      "date": "2026-12-16",
+      "kind": "week",
+      "src": "atlantic",
+      "key": "nb"
      },
      "est": {
-      "value": 184.8,
+      "value": 177.1,
       "target": "2026-12-18",
-      "rackDelta": -9.2,
+      "rackDelta": -2.1,
       "sigDelta": -0.7,
       "sigFrom": "2026-12-16",
       "sigTo": "2026-12-17",
       "taxDelta": 0,
       "rackNowLast": "2026-12-16",
-      "rackRef": 115.9,
+      "rackRef": 108.8,
       "rackNow": 106.7
      },
      "bt": {
@@ -2832,28 +2835,31 @@
       "to": "2026-11",
       "kind": "month"
      },
-     "isMax": false,
-     "regChangesTomorrow": null,
-     "monthly": null
+     "isMax": true,
+     "regChangesTomorrow": true,
+     "monthly": {
+      "date": "2026-11",
+      "value": 196.1
+     }
     },
     "diesel": {
      "latest": {
-      "value": 247.6,
-      "date": "2026-11",
-      "kind": "month",
-      "src": "statcan",
-      "key": "saint-john"
+      "value": 211.4,
+      "date": "2026-12-16",
+      "kind": "week",
+      "src": "atlantic",
+      "key": "nb"
      },
      "est": {
-      "value": 209.8,
+      "value": 208.3,
       "target": "2026-12-18",
-      "rackDelta": -32.9,
+      "rackDelta": -2.7,
       "sigDelta": 0,
       "sigFrom": null,
       "sigTo": null,
       "taxDelta": 0,
       "rackNowLast": "2026-12-16",
-      "rackRef": 185.5,
+      "rackRef": 155.3,
       "rackNow": 152.6
      },
      "bt": {
@@ -2865,9 +2871,12 @@
       "to": "2026-11",
       "kind": "month"
      },
-     "isMax": false,
-     "regChangesTomorrow": null,
-     "monthly": null
+     "isMax": true,
+     "regChangesTomorrow": true,
+     "monthly": {
+      "date": "2026-11",
+      "value": 247.6
+     }
     }
    }
   },
