@@ -13,11 +13,13 @@ export default function NumberField({ id, label, value, onChange, unit = '', min
   const selectPending = useRef(false);
   const guardMouseUp = useRef(false);
   useLayoutEffect(() => { if (selectPending.current) { selectPending.current = false; input.current?.select(); } });
-  const display = focused ? raw : (value === 0 ? '' : formatNumber(value, decimals, lang));
+  // Décimales utiles seulement (« 55 », « 45,5 ») : le champ montre exactement la valeur calculée.
+  const display = focused ? raw : (value === 0 ? '' : formatNumber(value, Number.isInteger(value) ? 0 : decimals, lang));
   const handleChange = useCallback((e: ChangeEvent<HTMLInputElement>) => {
     const filtered = e.target.value.replace(/[^0-9.,\s-]/g, '');
     setRaw(filtered);
-    const n = parseLocaleNumber(filtered);
+    // Arrondi aux décimales du champ : sinon « 45,5 » s'affichait « 46 » et le calcul gardait 45,5.
+    const k = 10 ** decimals, n = Math.round(parseLocaleNumber(filtered) * k) / k;
     setOver(n > max);
     onChange(Math.min(n, max));
   }, [onChange, max]);

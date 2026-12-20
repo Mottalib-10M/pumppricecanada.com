@@ -9,7 +9,7 @@ import { formatRate, type Lang } from './format';
 import {
   CITY_IDS, PRICED_IDS, FUELS, PROVS, TODAY, TOMORROW, VEHICLE_IDS, VEHICLE_NAMES, EXCISE,
   city, cityName, fuelOf, provName, salesRate, salesLabel, proxyName, cityBreakdown, headline, vehicleL100,
-  cpl, cents, dollars, pct, num, day, weekday, fuelName, srcName, when, btText, fillCost, litresFor, type Fuel,
+  cpl, cents, dollars, pct, num, day, weekday, fuelName, srcName, when, btText, fillCost, litresFor, type Fuel, type FuelData,
 } from './data';
 import { exciseAt } from './engine/estimate';
 
@@ -27,7 +27,7 @@ const fuelField = (l: Lang, def: Fuel = 'regular', cityKey = 'v'): Input => ({
   kind: 'select', id: 'c', label: T(l, 'Carburant', 'Fuel'), def,
   options: (v: V) => FUELS.filter((f) => fuelOf(String(v[cityKey] ?? 'toronto'), f)).map((f) => ({ value: f, label: cap(fuelName(f, l)) })),
 });
-const tankField = (l: Lang, def = 55, adv = false): Input => ({ id: 'r', label: T(l, 'Litres à mettre', 'Litres to buy'), def, unit: 'L', max: 400, help: T(l, 'Un plein de voiture compacte : 45 L environ ; camionnette : 90 L', 'A compact car fill-up: about 45 L; a pickup: about 90 L'), adv });
+const tankField = (l: Lang, def = 55, adv = false): Input => ({ id: 'r', label: T(l, 'Litres à mettre', 'Litres to buy'), def, unit: 'L', max: 400, decimals: 1, help: T(l, 'Un plein de voiture compacte : 45 L environ ; camionnette : 90 L', 'A compact car fill-up: about 45 L; a pickup: about 90 L'), adv });
 const kmField = (l: Lang, def = 15000, adv = true): Input => ({ id: 'k', label: T(l, 'Kilomètres par an', 'Kilometres a year'), def, unit: 'km', max: 200000, adv });
 const l100Field = (l: Lang, def = 8.7, adv = true): Input => ({ id: 'q', label: T(l, 'Consommation', 'Fuel consumption'), def, unit: 'L/100 km', max: 40, decimals: 1, help: T(l, 'Cote combinée de votre véhicule (étiquette ÉnerGuide)', 'Combined rating of your vehicle (EnerGuide label)'), adv });
 
@@ -38,6 +38,16 @@ function provenance(id: string, f: Fuel, l: Lang): string {
   if (c.proxy) parts.push(T(l, `Pas de moyenne officielle propre à ${c.name.fr} : le chiffre est celui publié pour ${proxyName(c.proxy, l)}.`, `No official average of its own for ${c.name.en}: the figure is the one published for ${proxyName(c.proxy, l)}.`));
   if (d.isMax) parts.push(T(l, 'Prix MAXIMAL fixé par le régulateur, taxes comprises : une station peut vendre moins cher.', 'MAXIMUM price set by the regulator, taxes included: a station may sell for less.'));
   return parts.join(' ');
+}
+
+/** Ce que mesure l'écart passé : même ville, même carburant, d'un relevé au suivant ; une moyenne, pas une fourchette garantie. */
+export function btScope(id: string, b: FuelData['bt'], l: Lang): string {
+  if (!b) return '';
+  const step = { day: T(l, 'd’une moyenne quotidienne à la suivante (1 jour)', 'from one daily average to the next (1 day)'), week: T(l, 'd’un relevé hebdomadaire au suivant (7 jours)', 'from one weekly survey to the next (7 days)'), month: T(l, 'd’une moyenne mensuelle à la suivante (1 mois)', 'from one monthly average to the next (1 month)') }[b.kind];
+  const serie = city(id).proxy ? T(l, 'pour la série reprise ici et ce carburant', 'for the series used here and this fuel') : T(l, 'pour cette ville et ce carburant', 'for this city and this fuel');
+  return T(l,
+    `L’écart de ± ${num(b.mae, l, 1)} ¢ est une moyenne, pas une fourchette garantie : il est mesuré ${serie}, ${step}, sur ${b.n} relevés ; environ une fois sur dix, il a atteint ${num(b.p90, l, 1)} ¢ ou plus.`,
+    `The ±${num(b.mae, l, 1)}¢ is an average, not a guaranteed range: it is measured ${serie}, ${step}, over ${b.n} surveys; about one time in ten it reached ${num(b.p90, l, 1)}¢ or more.`);
 }
 
 /** Lignes de l'estimation du lendemain (méthode publiée). */
@@ -59,9 +69,14 @@ export const SPECS: Record<string, (l: Lang, arg?: Args) => ToolSpec> = {
       const id = s(v, 'v'), f = s(v, 'c') as Fuel, d = fuelOf(id, f)!;
       const h = headline(d), e = d.est;
       const br = cityBreakdown(id, f, h.value, TOMORROW, l);
-      const fill = fillCost(n(v, 'r'), h.value), fillT = fillCost(n(v, 'r'), e.value);
+      // Montants arrondis au cent AVANT affichage : l'écart affiché est exactement la différence des deux montants affichés.
+      const c2 = (x: number) => Math.round(x * 100) / 100;
+      const fill = c2(fillCost(n(v, 'r'), h.value)), fillT = c2(fillCost(n(v, 'r'), e.value));
       const year = fillCost(litresFor(n(v, 'k'), n(v, 'q')), e.value);
       const diff = e.value - h.value;
+      // Les deux pleins portent leur date.
+      const litres = n(v, 'r'), L = num(litres, l, Number.isInteger(litres) ? 0 : 1), dated = !h.isEstimate && !d.isMax;
+      const gap = c2(fillT - fill), err = d.bt ? c2(fillCost(litres, d.bt.mae)) : 0;
       return {
         label: h.isEstimate
           ? T(l, `${cap(fuelName(f, l))} à ${cityName(id, l)}, estimation pour le ${day(TOMORROW, l)}`, `${cap(fuelName(f, l))} in ${cityName(id, l)}, estimate for ${day(TOMORROW, l)}`)
@@ -71,13 +86,18 @@ export const SPECS: Record<string, (l: Lang, arg?: Args) => ToolSpec> = {
           ? T(l, `Dernière moyenne officielle : ${cpl(d.latest.value, l)} (${when(d, l)}).`, `Last official average: ${cpl(d.latest.value, l)} (${when(d, l)}).`)
           : T(l, `Estimation pour demain, ${weekday(TOMORROW, l)} ${day(TOMORROW, l)} : ${cpl(e.value, l)} (${cents(diff, l)}).`, `Estimate for tomorrow, ${weekday(TOMORROW, l)}, ${day(TOMORROW, l)}: ${cpl(e.value, l)} (${cents(diff, l)}).`),
         rows: [
-          [T(l, `Plein de ${num(n(v, 'r'), l)} L à ce prix`, `${num(n(v, 'r'), l)} L at this price`), dollars(fill, l), fill],
-          [T(l, `Le même plein demain (estimation)`, `The same fill-up tomorrow (estimate)`), dollars(fillT, l), fillT],
+          [dated ? T(l, `Plein de ${L} L au prix du ${day(d.latest.date, l)}`, `${L} L at the ${day(d.latest.date, l)} price`) : T(l, `Plein de ${L} L à ce prix`, `${L} L at this price`), dollars(fill, l), fill],
+          [T(l, `Le même plein à l’estimation du ${day(TOMORROW, l)}`, `The same fill-up at the ${day(TOMORROW, l)} estimate`), dollars(fillT, l), fillT],
+          ...(dated ? [[T(l, 'Écart entre les deux', 'Difference between the two'), `${gap > 0 ? '+' : gap < 0 ? '−' : ''}${dollars(Math.abs(gap), l)}`] as [string, string]] : []),
+          ...(d.bt ? [[T(l, `Erreur habituelle de l’estimation sur ${L} L`, `Usual error of the estimate on ${L} L`), T(l, `± ${dollars(err, l)}`, `±${dollars(err, l)}`)] as [string, string]] : []),
           [T(l, `Carburant pour ${num(n(v, 'k'), l)} km par an`, `Fuel for ${num(n(v, 'k'), l)} km a year`), dollars(year, l, 0)],
           [T(l, 'Taxes dans un litre', 'Taxes in one litre'), `${cpl(br.salesTax + br.lines.reduce((a, x) => a + x.cpl, 0), l)} (${pct(br.taxShare, l)})`],
           [T(l, 'Écart passé de l’estimation', 'Past error of the estimate'), btText(d.bt, l)],
         ],
-        note: provenance(id, f, l),
+        note: [provenance(id, f, l),
+          dated && d.bt && Math.abs(gap) <= err ? T(l, 'L’écart prévu est plus petit que l’erreur habituelle : rien ne permet de dire lequel des deux pleins coûtera le moins.', 'The expected difference is smaller than the usual error: nothing tells which of the two fill-ups will cost less.') : '',
+          btScope(id, d.bt, l),
+          d.isMax ? '' : T(l, 'Prix moyen de ville, pas celui d’une station aujourd’hui.', 'A city average, not the price at one station today.')].filter(Boolean).join(' '),
       };
     },
   }),

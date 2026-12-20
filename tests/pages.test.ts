@@ -8,7 +8,8 @@ import { writeFileSync, mkdirSync } from 'node:fs';
 import { GUIDES } from '../src/lib/pages';
 import { helpers, SOURCES } from '../src/lib/helpers';
 import { ROUTES } from '../src/i18n/routes';
-import { TOOL_KINDS } from '../src/lib/tool-specs';
+import { TOOL_KINDS, runTool } from '../src/lib/tool-specs';
+import { fuelOf } from '../src/lib/data';
 import type { FAQ } from '../src/lib/page-types';
 import { HOME } from '../src/content/home';
 import { PLANNED_IDS } from '../src/lib/planned';
@@ -82,3 +83,25 @@ describe('fichiers de contenu', () => {
 
 mkdirSync('.cache-raw', { recursive: true });
 writeFileSync('.cache-raw/page-texts.json', JSON.stringify(Object.fromEntries(items.map((it) => [`${it.id}/${it.lang}`, { kind: it.lang, text: [it.intro, it.resume, text(it.body), ...it.faqs.flatMap((f) => [f.q, f.a])].join(' ') }]))));
+
+// Avis du 2026-12-20 : les deux pleins datés, leur écart et l'erreur habituelle sur le même volume doivent se recouper au cent.
+describe('ville : comparaison honnête des deux pleins', () => {
+  const cents = (x: string) => Math.round(parseFloat(x.replace(/[^\d.,-]/g, '').replace(',', '.')) * 100);
+  for (const [id, fuel, litres] of [['toronto', 'regular', 50], ['toronto', 'premium', 55], ['toronto', 'diesel', 45.5]] as const) {
+    it(`${id} ${fuel} ${litres} L`, () => {
+      const d = fuelOf(id, fuel)!, out = runTool('ville', 'en', { v: id, c: fuel, r: litres });
+      expect(Math.abs(cents(out.rows[0][1]) - litres * d.latest.value)).toBeLessThanOrEqual(0.51);
+      expect(Math.abs(cents(out.rows[1][1]) - litres * d.est.value)).toBeLessThanOrEqual(0.51);
+      expect(out.rows[0][0]).toContain(`${litres} L`);
+      const gap = out.rows.find((r) => r[0] === 'Difference between the two')!;
+      expect(cents(gap[1].replace('−', '-'))).toBe(cents(out.rows[1][1]) - cents(out.rows[0][1]));
+      if (d.bt) {
+        expect(Math.abs(cents(out.rows.find((r) => r[0].startsWith('Usual error'))![1]) - litres * d.bt.mae)).toBeLessThanOrEqual(0.51);
+        expect(out.note).toContain('not a guaranteed range');
+      }
+    });
+  }
+  it('prix maximal réglementé ou moyenne mensuelle : pas de faux écart daté', () => {
+    for (const id of ['halifax', 'calgary']) expect(runTool('ville', 'en', { v: id }).rows.some((r) => r[0] === 'Difference between the two')).toBe(false);
+  });
+});
