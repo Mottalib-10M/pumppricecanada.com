@@ -42,6 +42,8 @@ export interface LangPage {
   /** 150 à 160 caractères, année comprise. */
   description: string;
   h1: string; intro: string;
+  /** Ligne d'accès sous l'introduction (HTML), facultative : les horizons de la page. */
+  lead?: (h: Helpers) => string;
   /** UN paragraphe de 120 mots ou plus : la réponse directe, chiffrée (RECETTE §21). */
   resume: string;
   faqs: FAQ[];

@@ -35,7 +35,7 @@ const rows = ids.map((id) => {
   <header class="mb-4">
     <h1 class="text-[1.7rem] font-bold text-navy-900 max-sm:leading-tight sm:text-3xl md:text-4xl">{x.h1}</h1>
     <p class="mt-2 text-base text-navy-700 sm:text-lg">{x.intro}</p>
-    <p class="mt-1 text-sm text-navy-600"><a href={route('method', lang)} class="underline">{fr ? 'Méthode et écart mesuré' : 'Method and measured error'}</a> · <a href={route('about', lang)} class="underline">{fr ? 'Qui publie ce site' : 'Who publishes this site'}</a></p>
+    <p class="mt-1 text-sm text-navy-600"><a href={route('method', lang)} class="underline">{fr ? 'Méthode et écart mesuré' : 'Method and measured error'}</a>{hasRoute('forecast', lang) && <> · <a href={route('forecast', lang)} class="underline">Dated tax changes in 2027</a></>} · <a href={route('about', lang)} class="underline">{fr ? 'Qui publie ce site' : 'Who publishes this site'}</a></p>
   </header>
   <div data-outil data-chrome><Tool kind="ville" lang={lang} arg={{ v: fr ? 'montreal' : 'toronto' }} idPrefix="home" /></div>
   <dl data-chrome class="limits my-6 text-sm">
