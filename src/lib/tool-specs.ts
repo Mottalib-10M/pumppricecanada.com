@@ -64,7 +64,8 @@ function estRows(id: string, f: Fuel, l: Lang): Array<[string, string]> {
 export const SPECS: Record<string, (l: Lang, arg?: Args) => ToolSpec> = {
   /* Accueil et pages de ville : prix du jour, demain, plein, budget, taxes */
   ville: (l) => ({
-    inputs: [cityField(l), fuelField(l), tankField(l), kmField(l), l100Field(l)],
+    // Litres dans « More options » comme pour la comparaison : le prix tient dans le premier écran du téléphone (passe 3 Clarity, 2026-12-20 : 842 px sur 800).
+    inputs: [cityField(l), fuelField(l), tankField(l, 55, true), kmField(l), l100Field(l)],
     run: (v) => {
       const id = s(v, 'v'), f = s(v, 'c') as Fuel, d = fuelOf(id, f)!;
       const h = headline(d), e = d.est;
