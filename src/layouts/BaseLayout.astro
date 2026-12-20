@@ -179,12 +179,15 @@ const crumbAside = Astro.slots.has('crumb-aside') ? (await Astro.slots.render('c
       const toggle = document.getElementById('mobile-menu-toggle'); const menu = document.getElementById('mobile-menu');
       toggle?.addEventListener('click', () => { const hidden = menu?.classList.toggle('hidden'); toggle.setAttribute('aria-expanded', hidden ? 'false' : 'true'); });
       document.querySelectorAll('.mobile-section-toggle').forEach((btn) => { btn.addEventListener('click', () => { const c = btn.nextElementSibling; const open = c?.classList.toggle('hidden') === false; btn.setAttribute('aria-expanded', open ? 'true' : 'false'); btn.querySelector('.mobile-chevron')?.classList.toggle('rotate-180'); }); });
-      const closeAll = () => document.querySelectorAll('.nav-dropdown-panel').forEach((p) => p.classList.add('hidden'));
+      // aria-expanded suit l'état réel de chaque panneau ; Échap ferme aussi le menu mobile et rend le focus au bouton.
+      const closeAll = () => { document.querySelectorAll('.nav-dropdown-panel').forEach((p) => p.classList.add('hidden')); document.querySelectorAll('.nav-dropdown-trigger').forEach((b) => b.setAttribute('aria-expanded', 'false')); };
+      const closeMenu = () => { if (!menu || menu.classList.contains('hidden')) return; menu.classList.add('hidden'); toggle?.setAttribute('aria-expanded', 'false'); toggle?.focus(); };
       document.querySelectorAll('.nav-dropdown').forEach((dd) => { const trigger = dd.querySelector('.nav-dropdown-trigger'); const panel = dd.querySelector('.nav-dropdown-panel'); let to: ReturnType<typeof setTimeout>;
-        dd.addEventListener('mouseenter', () => { clearTimeout(to); closeAll(); panel?.classList.remove('hidden'); });
-        dd.addEventListener('mouseleave', () => { to = setTimeout(() => panel?.classList.add('hidden'), 150); });
-        trigger?.addEventListener('click', () => { const h = panel?.classList.contains('hidden'); closeAll(); if (h) panel?.classList.remove('hidden'); }); });
-      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeAll(); });
+        const open = () => { closeAll(); panel?.classList.remove('hidden'); trigger?.setAttribute('aria-expanded', 'true'); };
+        dd.addEventListener('mouseenter', () => { clearTimeout(to); open(); });
+        dd.addEventListener('mouseleave', () => { to = setTimeout(() => { panel?.classList.add('hidden'); trigger?.setAttribute('aria-expanded', 'false'); }, 150); });
+        trigger?.addEventListener('click', () => { const h = panel?.classList.contains('hidden'); closeAll(); if (h) open(); }); });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeAll(); closeMenu(); } });
       document.addEventListener('click', (e) => { if (!(e.target as HTMLElement).closest('.nav-dropdown')) closeAll(); });
     </script>
     <ConsentBanner lang={lang} />

@@ -13,6 +13,15 @@ import { optsOf, resolve, type Input, type V } from '../../lib/tool-types';
 import { t } from '../../i18n/ui';
 import type { Lang } from '../../lib/format';
 
+/** Un seul événement de réussite par session, après un vrai changement de champ, jamais au chargement ; il ne porte
+ *  que le type d'outil, aucune saisie ni résultat. */
+let envoye = false;
+function reussite(kind: string) {
+  if (envoye) return; envoye = true;
+  try { if (sessionStorage.getItem('ppc-reussite')) return; sessionStorage.setItem('ppc-reussite', '1'); } catch { /* stockage bloqué : une fois par page */ }
+  (window as unknown as { gtag?: (...a: unknown[]) => void }).gtag?.('event', 'tool_result', { tool: kind });
+}
+
 interface Props { kind: string; lang: Lang; arg?: string; methodHref?: string; idPrefix?: string }
 
 export default function SpecTool({ kind, lang, arg, methodHref, idPrefix = 't' }: Props) {
@@ -36,7 +45,7 @@ export default function SpecTool({ kind, lang, arg, methodHref, idPrefix = 't' }
   const rv = useMemo(() => resolve(spec.inputs, v), [v, spec]);
   useEffect(() => updateURL(rv as Record<string, string | number>), [rv]);
   const out = useMemo(() => spec.run(rv), [rv, spec]);
-  const set = (id: string) => (x: number | string) => setV((o) => ({ ...o, [id]: x }));
+  const set = (id: string) => (x: number | string) => { setV((o) => ({ ...o, [id]: x })); reussite(kind); };
   const field = (i: Input) => {
     const id = `${idPrefix}-${i.id}`;
     const cls = i.wide ? 'sm:col-span-2 lg:col-span-1' : '';
@@ -55,7 +64,8 @@ export default function SpecTool({ kind, lang, arg, methodHref, idPrefix = 't' }
           {main.map(field)}
           {adv.length > 0 && (
             <details className="sm:col-span-2 lg:col-span-1 rounded-lg border border-navy-200 px-3 py-2">
-              <summary className="cursor-pointer text-sm font-medium text-navy-700">{ui.moreOptions}</summary>
+              {/* Zone cliquable de 44 px de haut (avis du 2026-12-20 : 21 px mesurés). */}
+              <summary className="-mx-3 -my-2 cursor-pointer px-3 py-3 text-sm font-medium text-navy-700">{ui.moreOptions}</summary>
               <div className="mt-3 grid grid-cols-1 gap-x-4 gap-y-3 sm:grid-cols-2 lg:grid-cols-1">{adv.map(field)}</div>
             </details>
           )}
