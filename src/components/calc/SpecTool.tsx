@@ -56,14 +56,16 @@ export default function SpecTool({ kind, lang, arg, methodHref, idPrefix = 't' }
   const main = spec.inputs.filter((i) => !i.adv), adv = spec.inputs.filter((i) => i.adv);
   // Deux champs ou moins (outil « demain ») : champs côte à côte et résultat dessous, sinon vide de 277 px sous les champs (audit 2026-12-10).
   const few = main.length <= 2 && adv.length === 0;
+  // Deux champs (ville et carburant) côte à côte dès le téléphone : le prix remonte dans le premier écran (décision du 2026-12-21, /fr/ à 360 px : 776 px).
+  const pair = main.length === 2;
   return (
     <div className="rounded-xl border border-navy-200 bg-white p-4 sm:p-5">
       {/* Bureau : deux colonnes égales et champs empilés, sinon grand vide sous les champs à côté d'un résultat étroit et haut (check-rendu, 2026-11-30). */}
       <div className={few ? 'grid gap-5' : 'grid gap-5 lg:grid-cols-2'}>
-        <form className={few ? 'grid content-start grid-cols-1 gap-x-4 gap-y-3 sm:grid-cols-2' : 'grid content-start grid-cols-1 gap-x-4 gap-y-3 sm:grid-cols-2 lg:grid-cols-1'} onSubmit={(e) => e.preventDefault()}>
+        <form className={`grid content-start gap-x-3 gap-y-3 sm:gap-x-4 ${pair ? 'grid-cols-2' : 'grid-cols-1 sm:grid-cols-2'} ${few ? '' : 'lg:grid-cols-1'}`} onSubmit={(e) => e.preventDefault()}>
           {main.map(field)}
           {adv.length > 0 && (
-            <details className="sm:col-span-2 lg:col-span-1 rounded-lg border border-navy-200 px-3 py-2">
+            <details className={`${pair ? 'col-span-2' : 'sm:col-span-2'} lg:col-span-1 rounded-lg border border-navy-200 px-3 py-2`}>
               {/* Zone cliquable de 44 px de haut (avis du 2026-12-20 : 21 px mesurés). */}
               <summary className="-mx-3 -my-2 cursor-pointer px-3 py-3 text-sm font-medium text-navy-700">{ui.moreOptions}</summary>
               <div className="mt-3 grid grid-cols-1 gap-x-4 gap-y-3 sm:grid-cols-2 lg:grid-cols-1">{adv.map(field)}</div>
