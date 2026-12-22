@@ -16,7 +16,7 @@
    "retrieved_at": "2026-12-22"
   },
   "atlantic": {
-   "latest": "2026-12-22",
+   "latest": "2026-12-18",
    "retrieved_at": "2026-12-22"
   }
  },
@@ -2893,22 +2893,22 @@
    "fuels": {
     "regular": {
      "latest": {
-      "value": 159.6,
-      "date": "2026-12-22",
-      "kind": "week",
-      "src": "atlantic",
-      "key": "nl-zone1"
+      "value": 177.3,
+      "date": "2026-11",
+      "kind": "month",
+      "src": "statcan",
+      "key": "st-johns"
      },
      "est": {
-      "value": 159.6,
+      "value": 166.8,
       "target": "2026-12-23",
-      "rackDelta": 0,
+      "rackDelta": -9.2,
       "sigDelta": 0,
       "sigFrom": null,
       "sigTo": null,
       "taxDelta": 0,
       "rackNowLast": "2026-12-16",
-      "rackRef": 106.7,
+      "rackRef": 115.9,
       "rackNow": 106.7
      },
      "bt": {
@@ -2920,12 +2920,9 @@
       "to": "2026-11",
       "kind": "month"
      },
-     "isMax": true,
-     "regChangesTomorrow": true,
-     "monthly": {
-      "date": "2026-11",
-      "value": 177.3
-     }
+     "isMax": false,
+     "regChangesTomorrow": null,
+     "monthly": null
     },
     "premium": {
      "latest": {
@@ -2962,22 +2959,22 @@
     },
     "diesel": {
      "latest": {
-      "value": 204.1,
-      "date": "2026-12-22",
-      "kind": "week",
-      "src": "atlantic",
-      "key": "nl-zone1"
+      "value": 249.4,
+      "date": "2026-11",
+      "kind": "month",
+      "src": "statcan",
+      "key": "st-johns"
      },
      "est": {
-      "value": 204.1,
+      "value": 211.6,
       "target": "2026-12-23",
-      "rackDelta": 0,
+      "rackDelta": -32.9,
       "sigDelta": 0,
       "sigFrom": null,
       "sigTo": null,
       "taxDelta": 0,
       "rackNowLast": "2026-12-16",
-      "rackRef": 152.6,
+      "rackRef": 185.5,
       "rackNow": 152.6
      },
      "bt": {
@@ -2989,12 +2986,9 @@
       "to": "2026-11",
       "kind": "month"
      },
-     "isMax": true,
-     "regChangesTomorrow": true,
-     "monthly": {
-      "date": "2026-11",
-      "value": 249.4
-     }
+     "isMax": false,
+     "regChangesTomorrow": null,
+     "monthly": null
     }
    }
   }
