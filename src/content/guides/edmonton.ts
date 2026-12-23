@@ -49,7 +49,7 @@ ${h.mini('classement', { p: ['c'], d: { z: 'W' }, t: 'Western cities, cheapest f
 <h2>Gas prices in Edmonton and Calgary</h2>
 <p>Both Alberta cities pay identical taxes, and their estimates rely on the same rack price, so the comparison isolates the retail market. At the estimates for ${h.day(K.TOMORROW)}, ${Math.abs(gapCal) < 0.05 ? 'the two cities are level' : `${gapCal > 0 ? 'Calgary' : 'Edmonton'} is ${h.cpl(Math.abs(gapCal))} higher`}.</p>
 ${h.mini('comparer', { p: ['w', 'k'], d: { v: ID, w: 'calgary' }, t: 'Edmonton against Calgary or another city' })}
-<p>The ${h.a('calgary', 'Calgary page')} looks in detail at the Alberta fuel tax relief, which stopped the 13-cent provincial tax on October 1, 2026, and at what the oil-price formula could mean from January 2027.</p>
+<p>The ${h.a('calgary', 'Calgary page')} looks in detail at the Alberta fuel tax relief, which stopped the 13-cent provincial tax on October 1, 2026, and at what the oil-price formula could mean from April 2027, now that the zero rate is confirmed until March 31, 2027.</p>
 
 <h2>Tax in an Edmonton litre</h2>
 <p>For now, an Edmonton litre of gasoline carries no per-litre tax at all: the Alberta fuel tax is not collected under the relief program and the federal excise has been suspended since April 20, 2026. The 5% GST, ${h.cpl(br.salesTax)} at the estimated price, is the only line left.</p>

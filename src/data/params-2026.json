@@ -226,12 +226,17 @@
        "from": "2026-10-01",
        "regular": 0,
        "diesel": 0
+      },
+      {
+       "from": "2027-01-01",
+       "regular": 0,
+       "diesel": 0
       }
      ]
     },
     "note": {
-     "en": "Fuel Tax Relief Program: the 13 ¢ tax is not collected from October 1 to at least December 31, 2026. From January 1, 2027 at the earliest, the rate will be 0, 4.5, 9 or 13 ¢ depending on the price of WTI oil, rising by 9 ¢ at most per quarter.",
-     "fr": "Programme d'allègement de la taxe sur les carburants : la taxe de 13 ¢ n'est pas perçue du 1er octobre au 31 décembre 2026 au moins. Au plus tôt le 1er janvier 2027, le taux sera de 0, 4,5, 9 ou 13 ¢ selon le prix du pétrole WTI, avec une hausse de 9 ¢ au plus par trimestre."
+     "en": "Fuel Tax Relief Program: the 13 ¢ tax is not collected from October 1, 2026 to March 31, 2027 (Special Notice Vol. 1 No. 54 of December 17, 2026). From April 1, 2027 at the earliest, the rate will be 0, 4.5, 9 or 13 ¢ depending on the price of WTI oil, rising by 9 ¢ at most per quarter.",
+     "fr": "Programme d'allègement de la taxe sur les carburants : la taxe de 13 ¢ n'est pas perçue du 1er octobre 2026 au 31 mars 2027 (avis spécial vol. 1 n° 54 du 17 décembre 2026). Au plus tôt le 1er avril 2027, le taux sera de 0, 4,5, 9 ou 13 ¢ selon le prix du pétrole WTI, avec une hausse de 9 ¢ au plus par trimestre."
     },
     "source": {
      "label": {
