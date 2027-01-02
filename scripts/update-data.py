@@ -179,7 +179,8 @@ def pdf_text(url):
 
 
 def week_dates(text):
-    m = re.search(r'Semaine du (\d{1,2})(?:er)? (?:(\w+) )?au (\d{1,2}) (\w+) (\d{4})', text)
+    # « 28 décembre 2026 au 1er janvier 2027 » : l'année et « 1er » apparaissent quand la semaine change d'année ou de mois.
+    m = re.search(r'Semaine du (\d{1,2})(?:er)? (?:(\w+) )?(?:\d{4} )?au (\d{1,2})(?:er)? (\w+) (\d{4})', text)
     if not m:
         raise ValueError('semaine introuvable dans rqe.pdf')
     d1, m1, d2, m2, y = m.groups()
@@ -391,6 +392,11 @@ def atlantic():
 SOURCES = {'statcan': statcan, 'ontario': ontario, 'regie': regie, 'atlantic': atlantic, 'vehicles': vehicles}
 
 if __name__ == '__main__':
+    if '--test' in sys.argv:
+        for texte, lundi in (('Semaine du 28 décembre 2026 au 1er janvier 2027', '2026-12-28'), ('Semaine du 21 au 25 décembre 2026', '2026-12-21'),
+                             ('Semaine du 28 septembre au 2 octobre 2026', '2026-09-28'), ('Semaine du 1er au 5 février 2027', '2027-02-01')):
+            assert week_dates(texte)[0].isoformat() == lundi, texte
+        sys.exit(print('dates de semaine : OK'))
     only = None
     if '--only' in sys.argv:
         only = sys.argv[sys.argv.index('--only') + 1].split(',')
